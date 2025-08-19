@@ -26,8 +26,7 @@ def principal():
         valor = float(input("Digite qual o valor que deseja depositar: "))
         print(("Você acabou de depositar: R$"), valor)
 
-        Saldo = Saldo + valor  # encontrar um jeito de escrever os resultados dentro de extrato
-
+        Saldo = Saldo + valor  
         extrato.append(f"+ R${valor:.2f}")
         principal()
 
@@ -72,3 +71,4 @@ def principal():
 
 
 principal()
+
